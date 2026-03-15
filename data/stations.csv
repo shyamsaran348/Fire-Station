@@ -1,0 +1,51 @@
+station_id,name,lat,lon,type,district,source
+0,Guindy Fire Station,13.01,80.22,existing,Chennai,TNFRS
+1,Mylapore Fire Station,13.035,80.27,existing,Chennai,TNFRS
+2,Anna Nagar Fire Station,13.085,80.21,existing,Chennai,TNFRS
+3,Ambattur Fire Station,13.114,80.147,existing,Chennai,TNFRS
+4,Tondiarpet Fire Station,13.125,80.29,existing,Chennai,TNFRS
+5,Egmore Fire Station,13.075,80.26,existing,Chennai,TNFRS
+6,Perungudi Fire Station,12.961,80.242,existing,Chennai,TNFRS
+7,Madhavaram Fire Station,13.151,80.232,existing,Chennai,TNFRS
+8,Coimbatore Central Fire Station,11.0168,76.9558,existing,Coimbatore,TNFRS
+9,Peelamedu Fire Station,11.028,77.002,existing,Coimbatore,TNFRS
+10,Singanallur Fire Station,10.992,77.015,existing,Coimbatore,TNFRS
+11,Madurai Central Fire Station,9.9252,78.1198,existing,Madurai,TNFRS
+12,Tallakulam Fire Station,9.937,78.109,existing,Madurai,TNFRS
+13,Thirumangalam Fire Station,9.814,77.983,existing,Madurai,TNFRS
+14,Trichy Central Fire Station,10.805,78.6856,existing,Tiruchirappalli,TNFRS
+15,Srirangam Fire Station,10.8618,78.69,existing,Tiruchirappalli,TNFRS
+16,Salem Central Fire Station,11.664,78.146,existing,Salem,TNFRS
+17,Attur Fire Station,11.5975,78.602,existing,Salem,TNFRS
+18,Tirunelveli Central Fire Station,8.7139,77.7567,existing,Tirunelveli,TNFRS
+19,Palayamkottai Fire Station,8.721,77.744,existing,Tirunelveli,TNFRS
+20,Thanjavur Fire Station,10.7867,79.1378,existing,Thanjavur,TNFRS
+21,Kumbakonam Fire Station,10.9607,79.3881,existing,Thanjavur,TNFRS
+22,Erode Central Fire Station,11.341,77.7172,existing,Erode,TNFRS
+23,Vellore Fire Station,12.9165,79.1325,existing,Vellore,TNFRS
+24,Tiruppur Central Fire Station,11.1085,77.3411,existing,Tiruppur,TNFRS
+25,Dindigul Fire Station,10.3624,77.9695,existing,Dindigul,TNFRS
+26,Thoothukudi Fire Station,8.7642,78.1348,existing,Thoothukudi,TNFRS
+27,Nagercoil Fire Station,8.1833,77.4119,existing,Kanyakumari,TNFRS
+28,Cuddalore Fire Station,11.748,79.7714,existing,Cuddalore,TNFRS
+29,Villupuram Fire Station,11.9395,79.4878,existing,Villupuram,TNFRS
+30,Krishnagiri Fire Station,12.5266,78.2149,existing,Krishnagiri,TNFRS
+31,Hosur Fire Station,12.7409,77.8253,existing,Krishnagiri,TNFRS
+32,Dharmapuri Fire Station,12.1275,78.1582,existing,Dharmapuri,TNFRS
+33,Ramanathapuram Fire Station,9.3639,78.8395,existing,Ramanathapuram,TNFRS
+34,Sivaganga Fire Station,10.1351,78.4872,existing,Sivaganga,TNFRS
+35,Karaikudi Fire Station,10.0732,78.7675,existing,Sivaganga,TNFRS
+36,Virudhunagar Fire Station,9.585,77.953,existing,Virudhunagar,TNFRS
+37,Tiruvannamalai Fire Station,12.2253,79.0747,existing,Tiruvannamalai,TNFRS
+38,Tiruvallur Fire Station,13.1434,79.9083,existing,Tiruvallur,TNFRS
+39,Avadi Fire Station,13.1145,80.1004,existing,Tiruvallur,TNFRS
+40,Chengalpattu Fire Station,12.692,79.9765,existing,Chengalpattu,TNFRS
+41,Tambaram Fire Station,12.9249,80.1,existing,Chengalpattu,TNFRS
+42,Karur Fire Station,10.9571,78.0766,existing,Karur,TNFRS
+43,Namakkal Fire Station,11.2189,78.1674,existing,Namakkal,TNFRS
+44,Nagapattinam Fire Station,10.7659,79.8424,existing,Nagapattinam,TNFRS
+45,Theni Fire Station,10.0104,77.4768,existing,Theni,TNFRS
+46,Pudukkottai Fire Station,10.3812,78.8214,existing,Pudukkottai,TNFRS
+47,Ooty Fire Station,11.4064,76.6932,existing,Nilgiris,TNFRS
+48,Coonoor Fire Station,11.353,76.7959,existing,Nilgiris,TNFRS
+49,Perambalur Fire Station,11.234,78.8836,existing,Perambalur,TNFRS
